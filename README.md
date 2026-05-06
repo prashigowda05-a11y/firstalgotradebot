@@ -1,0 +1,2 @@
+# firstalgotradebot
+for algo trading
